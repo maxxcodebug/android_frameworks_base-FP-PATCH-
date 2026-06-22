@@ -165,8 +165,7 @@ index c906e6594132..a381f850652f 100644
      private boolean mAttemptedToDismissKeyguard;
      private final Set<Callback> mCallbacks = new HashSet<>();
  
-+<<<<<<< HEAD
-+=======
++
 +    private UdfpsAnimation mUdfpsAnimation;
 +    private boolean mKeyguardCallbackRegistered = false;
 +
@@ -177,7 +176,6 @@ index c906e6594132..a381f850652f 100644
 +    private boolean mUseMtkGhbmDimming;
 +
 +
-+>>>>>>> 59dda69456b3 (SystemUI: Reverse MediaTek udfps dimlayer changes)
      @VisibleForTesting
      public static final VibrationAttributes UDFPS_VIBRATION_ATTRIBUTES =
              new VibrationAttributes.Builder()
@@ -185,8 +183,8 @@ index c906e6594132..a381f850652f 100644
          if (mWakefulnessLifecycle != null) {
              mWakefulnessLifecycle.addObserver(mWakefulnessLifecycleObserver);
          }
-+<<<<<<< HEAD
-+=======
++
++
 +
 +        if (com.android.internal.util.evolution.Utils.isPackageInstalled(mContext,
 +                "org.evolution.udfps.animations")) {
@@ -248,7 +246,7 @@ index c906e6594132..a381f850652f 100644
 +                    Settings.System.SMART_PIXELS_ON_POWER_SAVE,
 +                    1, mContext.getUserId());
 +        }
-+>>>>>>> 59dda69456b3 (SystemUI: Reverse MediaTek udfps dimlayer changes)
++
      }
  
      /**
