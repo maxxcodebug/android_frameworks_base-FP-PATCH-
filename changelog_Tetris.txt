@@ -1,0 +1,15 @@
+Android 17 based official build
+
+OS Side
+• Android 17 based
+• Latest security patch
+
+For more information:
+https://derpfest.org/blog/2026-09-07-android-17
+
+Device Side
+• Increased haptic feedback with a new power hint
+• Switched volume panel to the left side
+• Switched to classic UDFPS
+• Added Lunaris Dolby Atmos
+• Added Maxx Equalizer in Dolby Atmos
